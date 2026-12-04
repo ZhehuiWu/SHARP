@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "SHARP"
+version = "0.1.0"
+requires-python = ">=3.8"
+dependencies = [
+    "numpy",
+    "scipy",
+    "scikit-image",
+    "h5py",
+    "torch",
+    "rasterio",
+    "tomli; python_version < '3.11'",
+    "pyiqa==0.1.13",
+]
+
+[project.scripts]
+sharp = "sharp.__main__:main"
+
+[tool.setuptools]
+py-modules = ["train", "test"]
+
+[tool.setuptools.packages.find]
+include = ["sharp*"]
+
+[tool.setuptools.package-data]
+"sharp.data" = ["assets.json"]
+"sharp.restoration" = ["metric_weights/*.mat", "metric_weights/*.pth"]
