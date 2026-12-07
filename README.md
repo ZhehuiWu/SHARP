@@ -47,7 +47,7 @@ The default budget is 72 hours on GPUs 0–7. Use `--gpus` to select devices or 
 
 ### 1. Download and extract
 
-[Download checkpoints (placeholder)](https://example.com/sharp/checkpoints) · [Download test data (placeholder)](https://example.com/sharp/test-data)
+[Download checkpoints](https://drive.google.com/drive/folders/1nI4HpLG6qO8bAuQh9WybVzSJ4ch2akvv) · [Download test data](https://drive.google.com/drive/folders/1CoOPXQdi-9PLh2pstAWY2qlD7udQQhSh)
 
 Unpack the downloads if needed and place `checkpoints/` and `test_data/` under `assets/` with this layout:
 
