@@ -2,7 +2,7 @@
 
 Zhehui Wu, [Yong Chen](https://chenyong1993.github.io/yongchen.github.io/), He Huang, Yu Sheng, [Wei He](https://prowdiy.github.io/weihe.github.io/)<sup>†</sup>, [Naoto Yokoya](https://naotoyokoya.com/)<sup>†</sup>
 
-[arXiv (placeholder)](https://arxiv.org/abs/XXXX.XXXXX)
+[![arXiv](https://img.shields.io/badge/arXiv-2612.07138-b31b1b.svg)](https://arxiv.org/abs/2612.07138)
 
 ## Abstract
 
@@ -150,12 +150,13 @@ If you store the downloads elsewhere, pass `--asset-root /path/to/bundle` before
 If you use SHARP in your research, please cite the following paper.
 
 ```bibtex
-@misc{wu-sharp,
+@misc{wu2026sharpselfimprovinghyperspectralagent,
   title         = {{SHARP}: A Self-Improving Hyperspectral Agent for Restoration and Planning},
   author        = {Zhehui Wu and Yong Chen and He Huang and Yu Sheng and Wei He and Naoto Yokoya},
-  eprint        = {XXXX.XXXXX},
+  year          = {2026},
+  eprint        = {2612.07138},
   archivePrefix = {arXiv},
   primaryClass  = {cs.CV},
-  url           = {https://arxiv.org/abs/XXXX.XXXXX}
+  url           = {https://arxiv.org/abs/2612.07138}
 }
 ```
